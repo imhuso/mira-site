@@ -1,0 +1,15 @@
+{
+  "name": "mira-site",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "bun@1.4.4",
+  "scripts": {
+    "build": "bun build.ts",
+    "refresh": "bun refresh.ts",
+    "capture": "bun capture.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

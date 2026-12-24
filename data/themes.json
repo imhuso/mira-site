@@ -1,0 +1,80 @@
+{
+  "tokyo": {
+    "label": {
+      "en": "Tokyo Indigo",
+      "zh-CN": "星夜"
+    },
+    "palette": {
+      "sidebar": "#10121d",
+      "surface": "#262a42",
+      "fg": "#d2daf8",
+      "muted": "#828eb8",
+      "accent": "#7aa2f7"
+    }
+  },
+  "paper": {
+    "label": {
+      "en": "Warm Paper",
+      "zh-CN": "暖纸"
+    },
+    "palette": {
+      "sidebar": "#f2ecdf",
+      "surface": "#fffdf9",
+      "fg": "#261e16",
+      "muted": "#7a6a58",
+      "accent": "#c0562f"
+    }
+  },
+  "nord": {
+    "label": {
+      "en": "Nord Frost",
+      "zh-CN": "北境"
+    },
+    "palette": {
+      "sidebar": "#141b23",
+      "surface": "#2c3a4a",
+      "fg": "#e6f0f7",
+      "muted": "#89a1b5",
+      "accent": "#7ec7e0"
+    }
+  },
+  "sakura": {
+    "label": {
+      "en": "Sakura Mist",
+      "zh-CN": "樱雾"
+    },
+    "palette": {
+      "sidebar": "#f7e8ed",
+      "surface": "#fffcfd",
+      "fg": "#2d171e",
+      "muted": "#805c68",
+      "accent": "#bf496b"
+    }
+  },
+  "amber": {
+    "label": {
+      "en": "Golden Amber",
+      "zh-CN": "晨珀"
+    },
+    "palette": {
+      "sidebar": "#17130c",
+      "surface": "#332b1d",
+      "fg": "#f3ead8",
+      "muted": "#9e8f73",
+      "accent": "#ebb04d"
+    }
+  },
+  "mint": {
+    "label": {
+      "en": "Celadon Mint",
+      "zh-CN": "浅茗"
+    },
+    "palette": {
+      "sidebar": "#e6f3eb",
+      "surface": "#fcfefd",
+      "fg": "#132a1e",
+      "muted": "#537865",
+      "accent": "#248556"
+    }
+  }
+}
