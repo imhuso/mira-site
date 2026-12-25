@@ -11,7 +11,7 @@ const SITE_URL = "https://getmira.cv";
 const LINKS: Readonly<Record<"github" | "docs" | "download", string | null>> = {
   github: "https://github.com/imhuso/mira",
   docs: "https://github.com/imhuso/mira#readme",
-  download: null,
+  download: "https://github.com/imhuso/mira/releases/latest",
 };
 
 type Pair = readonly [title: string, body: string];
