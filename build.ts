@@ -9,8 +9,8 @@ const SITE_URL = "https://getmira.cv";
 
 /** Leave a link `null` until its target is public; the page then leaves it out. */
 const LINKS: Readonly<Record<"github" | "docs" | "download", string | null>> = {
-  github: null,
-  docs: null,
+  github: "https://github.com/imhuso/mira",
+  docs: "https://github.com/imhuso/mira#readme",
   download: null,
 };
 
